@@ -1,8 +1,10 @@
-Welcome to the ArabicBetacode wiki!
+# Welcome to the ArabicBetacode wiki!
 
-|:---:|
-| Alphabetic letters|
-|:------:|:-:|:----:|
+
+## Alphabetic letters|
+
+| betacode | transliteration | Arabic letter |
+----------------------------------------------
 | \_a | ā | alif |
 | b | b | bā’ |
 | t | t | tā’ |
@@ -44,4 +46,25 @@ Welcome to the ArabicBetacode wiki!
 | \_u | ū | wāw |
 | y | y | yā’ |
 | \_i | ī | yā’ |
+|:------:|:-:|:----:|
+
+
+## Non-alphabetic letters
+|:------:|:-:|:----:|
+| ' | ʾ | hamzaŧ |
+| /a | á | alif maqṣūraŧ |
+| :t | ŧ | tā’ marbūṭaŧ, add +, if in idafa (`\_amma:t+ Ba.gd\_ad) |
+|:------:|:-:|:----:|
+
+## Vowels
+
+|:------:|:-:|:----:|
+| ~a | ã | dagger alif |
+| a | a | fatḥaŧ |
+| u | u | ḍammaŧ |
+| i | i | kasraŧ |
+| ^n | ȵ | n of tanwīn |
+| .n | ȵ | n of tanwīn |
+| \_n | ȵ | n of tanwīn |
+| \*n | ȵ | n of tanwīn |
 |:------:|:-:|:----:|
