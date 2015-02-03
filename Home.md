@@ -1,7 +1,7 @@
 # Welcome to the ArabicBetacode wiki!
 
 
-## Alphabetic letters|
+## Alphabetic letters
 
 | betacode | transliteration | Arabic letter |
 ----------------------------------------------
