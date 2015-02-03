@@ -1,6 +1,5 @@
 Welcome to the ArabicBetacode wiki!
 
-| Alphabet letters |
 |:------:|:-:|:----:|
 |    \_a | ā | alif |
 |    b  | b | bā’ |
